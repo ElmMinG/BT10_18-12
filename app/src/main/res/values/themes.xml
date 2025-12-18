@@ -1,0 +1,12 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.BT10" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+
+        <!-- THÊM DÒNG NÀY VÀO ĐÂY ĐỂ SỬA LỖI -->
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+
+    <style name="Theme.BT10" parent="Base.Theme.BT10" />
+</resources>
